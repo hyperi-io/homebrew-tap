@@ -9,26 +9,26 @@
 class Macbash < Formula
   desc "Check bash scripts for macOS compatibility"
   homepage "https://github.com/hyperi-io/macbash"
-  version "1.5.12"
+  version "1.5.13"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://downloads.hyperi.io/macbash/v1.5.12/macbash-darwin-arm64.tar.gz"
-      sha256 "564db21efac2f13707e301cb5dab36139dccda013ca4a793a1cad1561272fc2d"
+      url "https://downloads.hyperi.io/macbash/v1.5.13/macbash-darwin-arm64.tar.gz"
+      sha256 "822940b49405056186210adbf134c925a2d5982ba1c18fa8010cd6874aa4e582"
     else
-      url "https://downloads.hyperi.io/macbash/v1.5.12/macbash-darwin-amd64.tar.gz"
-      sha256 "931f559aa4590db19ff9f4defe5e288521fc181b2ccdd89b9649ca0fed55b49b"
+      url "https://downloads.hyperi.io/macbash/v1.5.13/macbash-darwin-amd64.tar.gz"
+      sha256 "8688d0dc16ebbcc93611f0b14d061f57191fd72537f7d4679218c209d4f20d9f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://downloads.hyperi.io/macbash/v1.5.12/macbash-linux-arm64.tar.gz"
-      sha256 "71018c785e5bb6ed82da652f8859d5738374e2d9aa357d172b3492c110b11a62"
+      url "https://downloads.hyperi.io/macbash/v1.5.13/macbash-linux-arm64.tar.gz"
+      sha256 "5924b564224b8b204ac2b29ccbac2c6e1f4111376def9b2ffa54abb3b06f67d2"
     else
-      url "https://downloads.hyperi.io/macbash/v1.5.12/macbash-linux-amd64.tar.gz"
-      sha256 "78ce1a271ddecdbcbd284f3cf5464ef4463e2271550b3f9d02c2cf8a479ce828"
+      url "https://downloads.hyperi.io/macbash/v1.5.13/macbash-linux-amd64.tar.gz"
+      sha256 "141e4c4c9b7779c487a05143f5d3d8a08f1c2175c36b87c27f3bfa717e0aede0"
     end
   end
 
