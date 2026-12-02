@@ -16,20 +16,20 @@ class GitScrub < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-darwin-arm64.tar.gz"
-      sha256 "d8748d0cc56c578611d849d73d9b5c466719e3b243639b4a0f1a7948b7b1d0f7"
+      sha256 "1a43f80a4332306bac164b0520040e281163d6bd44256537067e9cd0376ff812"
     else
       url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-darwin-amd64.tar.gz"
-      sha256 "cd641664a563138c73f26a0f61a5e495bf32591456239c5035d2c4a3c84b81fc"
+      sha256 "ee5f33904fe54ff0b45c68a362cf936cc5f8cb942e49f7c97f5be54b66f6d2bb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-linux-arm64.tar.gz"
-      sha256 "ad5dd565c9b74136abae53b5ec0c31e1de979f6715f528d82ce9e55737b89447"
+      sha256 "64472e5e382e0f87656d14a61e0cda69de4c904bd93e173bee544f247e2d7332"
     else
       url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-linux-amd64.tar.gz"
-      sha256 "cc9fd25d1433b5ecbd115dda02f3b8b3a92a61838c2184e541149d4bf30f076b"
+      sha256 "ba71d6e341372639585d3f97f79a5ba13fdd9e03033465ab9c21a78db16dda72"
     end
   end
 
