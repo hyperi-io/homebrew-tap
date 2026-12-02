@@ -10,26 +10,26 @@
 class GitScrub < Formula
   desc "Surgical removal of unwanted content from git history"
   homepage "https://github.com/hyperi-io/git-scrub"
-  version "1.0.4"
+  version "1.0.5"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.4/git-scrub-1.0.4-darwin-arm64.tar.gz"
-      sha256 "9145b9fdefa8f41187e6928ec82f71931859e5abdc8c14efb34f2b8c59423365"
+      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-darwin-arm64.tar.gz"
+      sha256 "d8748d0cc56c578611d849d73d9b5c466719e3b243639b4a0f1a7948b7b1d0f7"
     else
-      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.4/git-scrub-1.0.4-darwin-amd64.tar.gz"
-      sha256 "311c9d30d6f2c82c2f1662491eafdd142ced9761cc379baa76c7abfdaf35275b"
+      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-darwin-amd64.tar.gz"
+      sha256 "cd641664a563138c73f26a0f61a5e495bf32591456239c5035d2c4a3c84b81fc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.4/git-scrub-1.0.4-linux-arm64.tar.gz"
-      sha256 "7cf9c29267bc0b4911c55ce8640a8606f13efaa62a59fb3d9147301b508c9fec"
+      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-linux-arm64.tar.gz"
+      sha256 "ad5dd565c9b74136abae53b5ec0c31e1de979f6715f528d82ce9e55737b89447"
     else
-      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.4/git-scrub-1.0.4-linux-amd64.tar.gz"
-      sha256 "3f853ab11b03bff384f1ccb88db985b1b8b4f3b931f75d55cb8fe140046d6311"
+      url "https://github.com/hyperi-io/git-scrub/releases/download/v1.0.5/git-scrub-1.0.5-linux-amd64.tar.gz"
+      sha256 "cc9fd25d1433b5ecbd115dda02f3b8b3a92a61838c2184e541149d4bf30f076b"
     end
   end
 
